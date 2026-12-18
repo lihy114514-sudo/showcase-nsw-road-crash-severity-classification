@@ -1,0 +1,39 @@
+# Data and generated artifacts
+data/raw/*
+data/processed/*
+results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/.gitkeep
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.venv/
+*.egg-info/
+
+# Large or private source material
+*.xlsx
+*.xls
+*.parquet
+*.joblib
+assignment/
+coursework/
+notebooks/
+.ipynb_checkpoints/
+
+# Private inputs, credentials and local exports
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.docx
+*.pdf
+*.ipynb
+*.zip
+*.pth
+*.pt
+*.csv
